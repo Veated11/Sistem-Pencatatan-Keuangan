@@ -1,0 +1,18 @@
+# Hasil build Maven 
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# File pengaturan IDE
+nbactions.xml
+nb-configuration.xml
+.netbeans/
+.vscode/
+.idea/
+*.iml
+
+# File sistem operasi
+.DS_Store
+Thumbs.db
